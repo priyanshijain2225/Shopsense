@@ -1,0 +1,12 @@
+# secrets
+.env
+
+# virtual env
+venv/
+
+# vector db / embeddings
+vectorbd/
+embeddings/
+
+# datasets (usually large)
+dataset/images/
